@@ -1,0 +1,5 @@
+source_branch: master
+trigger: workflow_dispatch
+urls: https://download.lenovo.com/consumer/mobiles/xalc120fqu9mwjc0.exe
+files:
+  - xalc120fqu9mwjc0.exe
