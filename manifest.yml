@@ -1,0 +1,5 @@
+source_branch: master
+trigger_workflow: aur
+package: claude-code
+files:
+  - claude-code-2.1.139-1-x86_64.pkg.tar.zst

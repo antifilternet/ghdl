@@ -1,0 +1,1 @@
+1f060a5470a4d10619ffea7cccbad39091a23cd1ff8f7a6df4c193a100f0225a  claude-code-2.1.139-1-x86_64.pkg.tar.zst
