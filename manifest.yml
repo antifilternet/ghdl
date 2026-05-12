@@ -1,0 +1,8 @@
+source_branch: master
+trigger_workflow: docker
+image: itzg/minecraft-server:latest
+files:
+  - docker_itzg_minecraft-server_latest.tar.gz.7z.001
+  - docker_itzg_minecraft-server_latest.tar.gz.7z.002
+  - docker_itzg_minecraft-server_latest.tar.gz.7z.003
+  - docker_itzg_minecraft-server_latest.tar.gz.7z.004
