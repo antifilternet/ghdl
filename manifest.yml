@@ -1,0 +1,5 @@
+source_branch: master
+trigger_workflow: docker
+image: ghcr.io/mhsanaei/3x-ui:latest
+files:
+  - docker_ghcr_io_mhsanaei_3x-ui_latest.tar.gz.7z.001
