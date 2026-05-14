@@ -1,0 +1,5 @@
+source_branch: master
+trigger_workflow: docker
+image: mk990/ssp2ws:latest
+files:
+  - docker_mk990_ssp2ws_latest.tar.gz
