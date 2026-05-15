@@ -1,0 +1,10 @@
+source_branch: master
+trigger_workflow: docker
+image: docker.gitea.com/runner-images:ubuntu-latest
+files:
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.001
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.002
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.003
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.004
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.005
+  - docker_docker_gitea_com_runner-images_ubuntu-latest.tar.gz.7z.006
