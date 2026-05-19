@@ -1,0 +1,7 @@
+source_branch: master
+trigger_workflow: google-play
+package_name: com.whatsapp.w4b
+architecture: arm64
+merge_splits: true
+files:
+  - com.whatsapp.w4b-261807404-merged.apk.7z
